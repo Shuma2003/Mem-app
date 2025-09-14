@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" href="../accents/icons/freepik__app_icon_in_the_style_of_popular_internet_mem.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mem program</title>
+</head>
+<body>
+<div class="container">
+        <header>
+            <h1>Генератор Мемов</h1>
+            <p>Создавайте смешные мемы легко и быстро! Загрузите изображение, добавьте текст и примените эффекты.</p>
+            
+            <div class="welcome-meme">
+                <img src="https://i.imgflip.com/4/4t0m5.jpg" alt="Пример мема">
+            </div>
+        </header>
+        
+        <div class="app-container">
+            <div class="editor-panel">
+                <h2 class="panel-title">Панель управления</h2>
+                
+                <div class="tool-section">
+                    <h3><i class="fas fa-file-upload"></i> Загрузка изображения</h3>
+                    <div class="upload-area" id="uploadArea">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Перетащите сюда изображение или кликните для выбора</p>
+                        <button class="btn" id="uploadBtn">Выбрать файл</button>
+                        <input type="file" id="fileInput" accept="image/*" hidden>
+                    </div>
+                </div>
+                
+                <div class="tool-section">
+                    <h3><i class="fas fa-font"></i> Текст мема</h3>
+                    <button class="btn" id="addTextBtn">Добавить текст</button>
+                    
+                    <div class="tool-options" id="textOptions">
+                        <div class="form-group">
+                            <label for="topText">Верхний текст</label>
+                            <textarea id="topText" placeholder="Введите текст для верхней части мема"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bottomText">Нижний текст</label>
+                            <textarea id="bottomText" placeholder="Введите текст для нижней части мема"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="fontFamily">Шрифт</label>
+                            <select id="fontFamily">
+                                <option value="Impact">Impact</option>
+                                <option value="Arial">Arial</option>
+                                <option value="Comic Sans MS">Comic Sans MS</option>
+                                <option value="Times New Roman">Times New Roman</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="textColor">Цвет текста</label>
+                            <input type="color" id="textColor" value="#ffffff">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="textSize">Размер текста (px)</label>
+                            <input type="range" id="textSize" min="20" max="60" value="40">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tool-section">
+                    <h3><i class="fas fa-magic"></i> Эффекты</h3>
+                    <button class="btn" id="effectsBtn">Применить эффекты</button>
+                    
+                    <div class="tool-options" id="effectsOptions">
+                        <div class="form-group">
+                            <label for="brightness">Яркость</label>
+                            <input type="range" id="brightness" min="0" max="200" value="100">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contrast">Контрастность</label>
+                            <input type="range" id="contrast" min="0" max="200" value="100">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="saturation">Насыщенность</label>
+                            <input type="range" id="saturation" min="0" max="200" value="100">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tool-section">
+                    <h3><i class="fas fa-crop-alt"></i> Обрезка</h3>
+                    <button class="btn" id="cropBtn">Обрезать изображение</button>
+                </div>
+            </div>
+            
+            <div class="preview-panel">
+                <h2 class="panel-title">Предпросмотр мема</h2>
+                
+                <div class="meme-preview" id="memePreview">
+                    <canvas id="memeCanvas"></canvas>
+                    <p id="placeholderText">Ваш мем появится здесь</p>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-warning" id="editBtn">Изменить мем</button>
+                    <button class="btn btn-success" id="saveBtn">Сохранить мем</button>
+                    <button class="btn btn-danger" id="resetBtn">Сбросить</button>
+                </div>
+
+                <a href="#" id="downloadLink" class="download-link hidden">
+                    <i class="fas fa-download"></i> Скачать мем
+                </a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Генератор Мемов | Создавайте и делитесь своими мемами</p>
+        </footer>
+    </div>
+    
+    <script src="../js/script.js"></script>
+</body>
+</html>
